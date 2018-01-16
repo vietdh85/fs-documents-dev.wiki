@@ -28,3 +28,14 @@ expect(@page.upper_content).to be nil
 # Good
 expect(@page.upper_content).to be_nil
 ```
+
+* Should use inline when there is only one line in `it` block
+```
+# Bad
+it do
+  expect(subject).to be_nil
+end
+
+# Good
+it { expect(subject).to be_nil }
+```
